@@ -9,7 +9,7 @@ This project analyses a dataset of 15 students across Grades 10-12 and three sub
 ## What's in this project
 
 | File | Description |
-| `Student_Performance_Dashboard.xlsx` | Interactive dashboard — KPI cards, pass-rate-by-subject and average-score-by-grade tables, a Term 1→Term 2 change tracker, an attendance risk list, and charts. Built entirely on live formulas, so it recalculates automatically if the source data changes. |
+| `Student_Performance_Dashboard.xlsx` | Interactive dashboard - KPI cards, pass-rate-by-subject and average-score-by-grade tables, a Term 1→Term 2 change tracker, an attendance risk list, and charts. Built entirely on live formulas, so it recalculates automatically if the source data changes. |
 | `students.csv` | Cleaned source data (15 students, 8 fields each). |
 
 ## Key findings
